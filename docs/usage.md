@@ -4,14 +4,14 @@
 
 ## 首次安装校验
 
-已安装正式版的用户可直接用「检查更新」，工具箱会自动验签。手动安装 v0.6.1 时，请从 [GitHub](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.1) 或 [国内下载页](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases) 下载同一版的 `R3E-Toolbox-Setup.exe`、`SHA256SUMS.txt` 和 `SHA256SUMS.sig`，放进同一个本地文件夹。
+已安装正式版的用户可直接用「检查更新」，工具箱会自动验签。手动安装 v0.6.2 时，请从 [GitHub](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.2) 或 [国内下载页](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases) 下载同一版的 `R3E-Toolbox-Setup.exe`、`SHA256SUMS.txt` 和 `SHA256SUMS.sig`，放进同一个本地文件夹。
 
 此版没有 Windows 发行者证书，系统可能显示「未知发布者」。请从独立可信的来源核对脚本或摘要。校验失败、文件来源不明或系统发出安全警告时，先停止安装并核实原因。
 
 - **只用 Windows**。在文件夹中打开 PowerShell，输入 `Get-FileHash .\R3E-Toolbox-Setup.exe -Algorithm SHA256`，与下方完整摘要比对。也可以将 [PowerShell 校验脚本](verify-installer.ps1) 放在同一文件夹，运行 `powershell.exe -NoProfile -File .\verify-installer.ps1`，一次比对三个文件的固定摘要。若系统禁止脚本，使用前面的单文件命令即可。
-- **直接验证签名**。如已安装 Node.js 22 或更新版本，将 [验签脚本](verify-installer.cjs) 放在同一文件夹，运行 `node .\verify-installer.cjs . v0.6.1`。它用内置公钥验证 Ed25519 签名，再检查版本号和安装包摘要。两个脚本都不会启动安装程序。
+- **直接验证签名**。如已安装 Node.js 22 或更新版本，将 [验签脚本](verify-installer.cjs) 放在同一文件夹，运行 `node .\verify-installer.cjs . v0.6.2`。它用内置公钥验证 Ed25519 签名，再检查版本号和安装包摘要。两个脚本都不会启动安装程序。
 
-v0.6.1 安装包的 SHA-256 为 `bcb4a5dccaee710d7a84edf7b5f2ff402ab60a05777da400b21e73164d92a6a9`。
+v0.6.2 安装包的 SHA-256 为 `b71063826acd142a3d3464e0e2e522be9d73b192b42e58dd7b883da5dc361daa`。
 
 ## 汉化与还原
 
@@ -23,6 +23,16 @@ v0.6.1 安装包的 SHA-256 为 `bcb4a5dccaee710d7a84edf7b5f2ff402ab60a05777da40
 工具只替换英文和西班牙文语言段。HUD 使用 Windows 已安装的中文字体。网页菜单通过 RaceRoom 的 `-webdev` 选项和本机回环连接加载译文。
 
 使用内置译文无需额外操作。自定义 CSV 没有官方签名，首次使用或文件内容变化时请重新核对来源。
+
+### 游戏文件变化提醒
+
+仅文件修改时间变化时，工具箱会复核文件内容。确认一致后会自动更新检查记录，无需重新汉化。旧版记录没有保存内容摘要时，工具箱会先核对汉化记录或本地可用的 Steam 原版清单。
+
+如果首页提示游戏版本、基础文本或赛中 HUD 有变化，点击「检查并修复」查看详情。点击「重新检查」可主动复核。检查通过后，首页会同步刷新。检查本身不会重写游戏文件。若仍有提示，请先退出游戏，再按对应组件的提示操作。缺少匹配备份或上次操作未完成时，请保留备份和日志。
+
+### 交流与反馈
+
+在「汉化启动」首页点击「加入群聊」打开 [QQ 邀请页](https://qm.qq.com/q/ziPwTd9984)。也可以点击「二维码与群号」，用手机 QQ 扫码或复制群号 **1128386065** 搜索。加群完全自愿，反馈问题也可以使用页面顶部的反馈链接。
 
 ## 记录与分析
 
