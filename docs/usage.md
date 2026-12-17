@@ -11,7 +11,7 @@
 - **只用 Windows**。在文件夹中打开 PowerShell，输入 `Get-FileHash .\R3E-Toolbox-Setup.exe -Algorithm SHA256`，与下方完整摘要比对。也可以将 [PowerShell 校验脚本](verify-installer.ps1) 放在同一文件夹，运行 `powershell.exe -NoProfile -File .\verify-installer.ps1`，一次比对三个文件的固定摘要。若系统禁止脚本，使用前面的单文件命令即可。
 - **直接验证签名**。如已安装 Node.js 22 或更新版本，将 [验签脚本](verify-installer.cjs) 放在同一文件夹，运行 `node .\verify-installer.cjs . v0.6.2`。它用内置公钥验证 Ed25519 签名，再检查版本号和安装包摘要。两个脚本都不会启动安装程序。
 
-v0.6.2 安装包的 SHA-256 为 `b71063826acd142a3d3464e0e2e522be9d73b192b42e58dd7b883da5dc361daa`。
+v0.6.2 安装包的 SHA-256 为 `fb68b7fba76bad5d7eb8f7dbf61024fa41b1417affe16216b8d3d9f5aa92d08a`。
 
 ## 汉化与还原
 
@@ -32,7 +32,7 @@ v0.6.2 安装包的 SHA-256 为 `b71063826acd142a3d3464e0e2e522be9d73b192b42e58d
 
 ### 交流与反馈
 
-在「汉化启动」首页点击「加入群聊」打开 [QQ 邀请页](https://qm.qq.com/q/ziPwTd9984)。也可以点击「二维码与群号」，用手机 QQ 扫码或复制群号 **1128386065** 搜索。加群完全自愿，反馈问题也可以使用页面顶部的反馈链接。
+在「汉化启动」首页点击「加入群聊」打开 [QQ 邀请页](https://qm.qq.com/q/ziPwTd9984)。也可以点击「二维码/群号」，用手机 QQ 扫码或复制群号 **1128386065** 搜索。加群完全自愿，反馈问题也可以使用页面顶部的反馈链接。
 
 ## 记录与分析
 

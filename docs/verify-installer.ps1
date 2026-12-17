@@ -6,9 +6,9 @@ param([Parameter(Position=0)][ValidateNotNullOrEmpty()][string] $Folder = $PSScr
 
 $ErrorActionPreference = 'Stop'
 $Version = '0.6.2'
-$SetupHash = 'b71063826acd142a3d3464e0e2e522be9d73b192b42e58dd7b883da5dc361daa'
-$ManifestHash = '24d9e8273c5c119fde811cce43e6a59a70e15fd48323b2aa4462467e79a73b22'
-$SignatureHash = 'e849b4c64702189e575a062cc9a931534162f30f788679bd6f973adf53718434'
+$SetupHash = 'fb68b7fba76bad5d7eb8f7dbf61024fa41b1417affe16216b8d3d9f5aa92d08a'
+$ManifestHash = 'e12da18fcfa78735b46f52c1736ae09577180f38559a15a83634ff688ee175d0'
+$SignatureHash = '2a83c958eb936bb4035bfda514754b08ed0e44995d6bbb3fc6df83beb40c70d0'
 $KeyHash = 'ae60569486ee75fbe538102f53c5c5da7e673b7f51b2bc6bf0596e9a95627e2f'
 
 function Get-ToolboxDigest([object] $InputData) {
