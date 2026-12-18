@@ -6,7 +6,7 @@ RaceRoom Racing Experience 非官方中文工具，支持一键汉化、实时�
 
 ## 下载与安装
 
-**v0.6.3 · Windows x64**　**[GitHub 下载](https://github.com/BBin17/r3e-toolbox/releases/download/v0.6.3/R3E-Toolbox-Setup.exe)** · **[国内下载](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases/download/v0.6.3/R3E-Toolbox-Setup.exe)** · [更新说明](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.3)
+**v0.6.4 · Windows x64**　**[GitHub 下载](https://github.com/BBin17/r3e-toolbox/releases/download/v0.6.4/R3E-Toolbox-Setup.exe)** · **[国内下载](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases/download/v0.6.4/R3E-Toolbox-Setup.exe)** · [更新说明](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.4)
 
 首次安装建议先[校验安装包](docs/usage.md#首次安装校验)。退出游戏，运行 `R3E-Toolbox-Setup.exe`。安装后点击「一键汉化并启动」，游戏期间保持工具箱运行。
 
