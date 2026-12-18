@@ -1,14 +1,14 @@
 ﻿#requires -Version 5.1
 # 从独立可信来源取得本脚本。它只比对指定版本的固定摘要，不启动或安装任何文件。
-# powershell.exe -NoProfile -File .\verify-installer.ps1 -Folder .\v0.6.4
+# powershell.exe -NoProfile -File .\verify-installer.ps1 -Folder .\v0.6.5
 [CmdletBinding()]
 param([Parameter(Position=0)][ValidateNotNullOrEmpty()][string] $Folder = $PSScriptRoot)
 
 $ErrorActionPreference = 'Stop'
-$Version = '0.6.4'
-$SetupHash = '126e68e8456ddbba715116dde94f14171793cc048bf29071c67e9f5a181bb687'
-$ManifestHash = '08efb0b964b3eac35fa68cbeb9c7a77d954c1820485ae182a009c74df167834e'
-$SignatureHash = '7e24a19805659ef4790e42ac8336557c2386e223ed3403312ac4f51b8ff5a131'
+$Version = '0.6.5'
+$SetupHash = 'c71dd23d30a0b9000b17847ec2b0b9bf3623d10b8069f4e18c41044049bcb8ca'
+$ManifestHash = '1eb1289f10d81632a0634a4c285da76ede5c3bd2bc3ef29ec33ec98a58aa5b99'
+$SignatureHash = '079517d0122931762f59a5abf18b25f9a4abdf955901f599a1016341a0ba252c'
 $KeyHash = 'ae60569486ee75fbe538102f53c5c5da7e673b7f51b2bc6bf0596e9a95627e2f'
 
 function Get-ToolboxDigest([object] $InputData) {
