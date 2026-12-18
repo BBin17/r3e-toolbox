@@ -1,5 +1,5 @@
 // 从独立可信来源取得本脚本。仅离线验证，不启动安装程序。
-// node verify-installer.cjs [附件所在文件夹] [目标版本，如 v0.6.5]
+// node verify-installer.cjs [附件所在文件夹] [目标版本，如 v0.6.51]
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
@@ -9,9 +9,9 @@ const key = Buffer.from('YImiAfhD+6UgmVX+QGLCBE/ndXB/D0oyj8RqJp9+sA4=', 'base64'
 const fingerprint = 'ae60569486ee75fbe538102f53c5c5da7e673b7f51b2bc6bf0596e9a95627e2f';
 const setup = 'R3E-Toolbox-Setup.exe';
 
-async function verify(folder = __dirname, tag = 'v0.6.5') {
+async function verify(folder = __dirname, tag = 'v0.6.51') {
     if (process.argv.length > 4 || !/^v?(?:0|[1-9]\d{0,8})(?:\.(?:0|[1-9]\d{0,8})){2}$/.test(tag)) {
-        throw new Error('请指定正式版本号，例如 v0.6.5。');
+        throw new Error('请指定正式版本号，例如 v0.6.51。');
     }
     tag = 'v' + tag.replace(/^v/, '');
     if (tag.startsWith('v0.') && Number(tag.split('.')[1]) < 5) {
