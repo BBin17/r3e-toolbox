@@ -6,11 +6,11 @@ RaceRoom Racing Experience 非官方中文工具，支持一键汉化、实时�
 
 ## 下载与安装
 
-**v0.6.60 · Windows x64**　**[GitHub 下载](https://github.com/BBin17/r3e-toolbox/releases/download/v0.6.60/R3E-Toolbox-Setup.exe)** · **[国内下载](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases/download/v0.6.60/R3E-Toolbox-Setup.exe)** · [更新说明](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.60)
+**v0.6.61 · Windows x64**　**[GitHub 下载](https://github.com/BBin17/r3e-toolbox/releases/download/v0.6.61/R3E-Toolbox-Setup.exe)** · **[国内下载](https://cnb.cool/bbin17-r3e/r3e-toolbox/-/releases/download/v0.6.61/R3E-Toolbox-Setup.exe)** · [更新说明](https://github.com/BBin17/r3e-toolbox/releases/tag/v0.6.61)
 
 首次安装建议先[校验安装包](docs/usage.md#首次安装校验)。退出游戏，运行 `R3E-Toolbox-Setup.exe`。安装后点击「一键汉化并启动」，游戏期间保持工具箱运行。
 
-**本版更新**　修复其他目录的同名程序导致安装器误报「无法确认 R3E 工具箱是否已退出」的问题。遇到短暂占用会自动重试。已安装旧版可直接点击「检查更新」。
+**本版更新**　「走线对比」里的绿色油门线和红色刹车线按 1% 开度分级，踩得越深，颜色越深。打开已有的本地圈次即可查看。
 
 **从旧版升级**　使用正式版内置译文时，无需先恢复原版。结束比赛和记录，退出游戏，在工具箱正式版或汉化工具 v0.4.8 底栏点击「检查更新」。更新完成后，点击「一键汉化并启动」。看到「译文有更新」或「基础文本待更新」时也可以直接启动。更早版本请先升至 [v0.4.8](https://github.com/BBin17/r3e-zh-tool/releases/tag/v0.4.8)，再检查更新。
 
